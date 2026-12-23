@@ -99,3 +99,7 @@ The mic has other registers, including firmware-update mode and factory reset. R
 The protocol details come from [letopg/pd200x-linux](https://github.com/letopg/pd200x-linux) (see its PROTOCOL.md) and [advnpzn/pd200x](https://github.com/advnpzn/pd200x).
 
 This project isn't affiliated with or endorsed by Maono.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
